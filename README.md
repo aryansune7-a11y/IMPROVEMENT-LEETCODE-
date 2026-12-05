@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0078-subsets) |
+| [0169-majority-element](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0200-number-of-islands) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0628-maximum-product-of-three-numbers) |
 | [1096-brace-expansion-ii](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1096-brace-expansion-ii) |
@@ -442,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0141-linked-list-cycle](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0169-majority-element) |
 | [1096-brace-expansion-ii](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1331-rank-transform-of-an-array) |
@@ -536,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0169-majority-element) |
 | [1267-count-servers-that-communicate](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1267-count-servers-that-communicate) |
 | [2029-stone-game-ix](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/2029-stone-game-ix) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -631,6 +635,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0169-majority-element) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Search Tree
@@ -702,4 +707,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
