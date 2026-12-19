@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/0143-reorder-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -331,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aryansune7-a11y/IMPROVEMENT-LEETCODE-/tree/master/2243-calculate-digit-sum-of-a-string) |
